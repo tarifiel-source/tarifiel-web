@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>TARIFIEL</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', Arial, sans-serif;
+      margin: 0;
+      background: #f4f6fb;
+      color: #1a1a1a;
+    }
+
+    header {
+      background: #0a2540;
+      color: white;
+      padding: 18px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .hero {
+      padding: 100px 20px 60px;
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #555;
+      margin-bottom: 35px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #0066ff;
+      color: white;
+      padding: 14px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* 🔥 SERVICIOS */
+
+    .services {
+      padding: 60px 20px 100px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .services h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .service-card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 35px rgba(0,0,0,0.12);
+    }
+
+    .service-card h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: #555;
+      font-size: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: #777;
+      font-size: 14px;
+    }
+
+    /* 📱 RESPONSIVE */
+
+    @media (max-width: 900px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 15px 20px; }
+
+      nav {
+        width: 100%;
+        justify-content: center;
+        margin-top: 10px;
+      }
+
+      .hero { padding: 60px 20px; }
+
+      .hero h1 { font-size: 32px; }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">TARIFIEL</div>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Servicios</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Soluciones inteligentes para tu negocio</h1>
+    <p>En TARIFIEL ayudamos a optimizar y hacer crecer tu proyecto.</p>
+    <a href="#" class="btn">Contactar</a>
+  </section>
+
+  <!-- 🔥 SECCIÓN SERVICIOS -->
+
+  <section class="services">
+    <h2>Nuestros Servicios</h2>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Consultoría</h3>
+        <p>Analizamos tu negocio para encontrar oportunidades de mejora y crecimiento.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Optimización</h3>
+        <p>Mejoramos procesos y costes para aumentar la rentabilidad de tu empresa.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Soporte</h3>
+        <p>Te acompañamos con asistencia continua para que tu proyecto nunca se detenga.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 TARIFIEL — Todos los derechos reservados
+  </footer>
+
+</body>
+</html>
